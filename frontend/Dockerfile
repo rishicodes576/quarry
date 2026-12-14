@@ -18,7 +18,7 @@ USER 10001:10001
 EXPOSE 3000
 CMD ["node", "server.js"]
 
-FROM mcr.microsoft.com/playwright:v1.64.1-noble@sha256:7852dc5a7d72f5fe458a597d690f6c42fbc8e9e26ddfa95f8e6ef552558d9bbf AS browser-tests
+FROM mcr.microsoft.com/playwright:v1.66.0-noble@sha256:34fd38488e4367bb217f88795119f8f07eb2822ee8684d7f24d3430945319bbe AS browser-tests
 WORKDIR /app
 ENV CI=1 NEXT_TELEMETRY_DISABLED=1
 COPY frontend/package*.json ./
